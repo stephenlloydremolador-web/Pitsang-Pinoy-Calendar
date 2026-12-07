@@ -1,0 +1,13 @@
+PITSANGPINOY - INSTALL (XAMPP)
+
+1. Start Apache and MySQL in the XAMPP Control Panel.
+2. Copy this whole folder to C:\xampp\htdocs\  (result: C:\xampp\htdocs\pitsangpinoy).
+3. Open http://localhost/phpmyadmin -> SQL tab -> paste ALL of database.sql -> Go.
+   (It now creates the database and all 5 tables, including "requests".)
+4. Open Database.php. XAMPP default is user root with EMPTY password. If you use another
+   MySQL user, put YOUR user/password there. Do not share this file.
+5. Open http://localhost/pitsangpinoy/test_connection.php  -> every line should say OK.
+   Then DELETE test_connection.php.
+6. Open http://localhost/pitsangpinoy/LOGIN.html (never double-click the file) and Register.
+7. Make an admin:  UPDATE users SET role='admin' WHERE username='your_username';
+8. Login history:  SELECT * FROM v_login_history;

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Request an Event &mdash; PitsangPinoy</title>
+  <link rel="icon" type="image/png" href="logo.png">
+  <link rel="stylesheet" href="CSS.css?v=3">
+<style>
+/* fallback so the form always looks right even if CSS.css is cached/old */
+#requestFormMount form{display:flex;flex-direction:column;gap:14px;max-width:680px;background:#fff;padding:22px;border-radius:12px;border:1px solid #E4DFD0;box-sizing:border-box}
+#requestFormMount .field{display:flex;flex-direction:column;gap:6px;width:100%}
+#requestFormMount label{display:block;font-size:13px;font-weight:600;color:#8A7A5C}
+#requestFormMount input[type=text],#requestFormMount input[type=date],#requestFormMount select,#requestFormMount textarea{display:block;width:100%;box-sizing:border-box;padding:10px 12px;border:1.5px solid #E4DFD0;border-radius:8px;background:#F4EEE0;color:#1B1B18;font:14px 'Space Grotesk',sans-serif}
+#requestFormMount textarea{min-height:96px;resize:vertical}
+#requestFormMount input[type=file]{width:100%;box-sizing:border-box;padding:8px 10px;border:1.5px solid #E4DFD0;border-radius:8px;background:#fff}
+#requestFormMount button[type=submit]{align-self:flex-start;background:#1F3A5F;color:#F4EEE0;border:0;border-radius:10px;padding:11px 20px;font-weight:600;cursor:pointer}
+</style>
+</head>
+<body class="page-request">
+  <div class="weave"></div>
+  <nav class="topnav">
+    <a class="nav-logo" href="HOMEPAGE.html" style="text-decoration:none;">
+      <img src="logo.png" alt="PitsangPinoy logo">
+      <span>PitsangPinoy</span>
+    </a>
+    <div class="nav-links"></div>
+  </nav>
+
+  <header>
+    <p class="eyebrow">Community Calendar</p>
+    <h1>Request an <em>Event</em></h1>
+    <p>Suggest a Philippine holiday, festival, or tradition to add to the PitsangPinoy calendar.</p>
+  </header>
+
+  <main>
+    <section>
+      <h2 class="section-title">Submit a Request</h2>
+      <div id="requestFormMount"></div>
+    </section>
+
+    <section>
+      <h2 class="section-title">My Requests</h2>
+      <div id="myReq"></div>
+    </section>
+  </main>
+
+  <script src="JAVASCRIPT.js?v=4"></script>
+</body>
+</html>
